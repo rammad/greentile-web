@@ -42,7 +42,7 @@
           "topic_RR99g9": {
             "type": "topic",
             "settings": {
-              "label": "ticket issues",
+              "label": "ticket/event questions",
               "value": "ticket",
               "email": "hello@greentilesocialclub.com",
               "default": false,
@@ -52,8 +52,8 @@
           "topic1": {
             "type": "topic",
             "settings": {
-              "label": "community popups",
-              "value": "community",
+              "label": "venue + vendor inquiries",
+              "value": "venuevendor",
               "email": "hello@greentilesocialclub.com",
               "default": true,
               "message_placeholder": "are you a venue or vendor looking to host with us? drop a note with your story and/or idea and we'll meet you on the other side!"
@@ -62,7 +62,7 @@
           "topic2": {
             "type": "topic",
             "settings": {
-              "label": "private events",
+              "label": "private event inquiries",
               "value": "private",
               "email": "partnerships@greentilesocialclub.com",
               "default": false,
@@ -72,19 +72,19 @@
           "topic3": {
             "type": "topic",
             "settings": {
-              "label": "brand partnerships",
+              "label": "brand partnership inquiries",
               "value": "partnerships",
               "email": "partnerships@greentilesocialclub.com",
               "default": false,
               "message_placeholder": "we're currently booking select projects for Lunar New Year 2027. please be detailed in your inquiry. response times may vary!"
             }
           },
-          "topic_gEWMLC": {
+          "topic_yQjHhh": {
             "type": "topic",
             "settings": {
-              "label": "mahjong consulting",
-              "value": "consulting",
-              "email": "partnerships@greentilesocialclub.com",
+              "label": "press inquiries",
+              "value": "press",
+              "email": "hello@greentilesocialclub.com",
               "default": false,
               "message_placeholder": ""
             }
@@ -105,7 +105,7 @@
           "topic1",
           "topic2",
           "topic3",
-          "topic_gEWMLC",
+          "topic_yQjHhh",
           "topic_Rt68yU"
         ],
         "settings": {
